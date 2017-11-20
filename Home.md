@@ -2,11 +2,13 @@ This is the beginning of the SEPAL wiki.  It's not much.  But we'll be working o
 
 # What is SEPAL?
 
-...to do
+SEPAL is a cloud computing-based platform for autonomous land monitoring using remotely-sensed data. It is a combination of Google Earth Engine and open source softwares ORFEO Toolbox, GDAL, R, R Studio Server, R Shiny Server, SNAP Toolkit, and OpenForis Geospatial Toolkit. It allows users to access powerful cloud-computing resources to query, access and process satellite data quickly and efficiently for creating advanced analyses. 
+
+SEPAL is currently in a BETA testing mode only. It is undergoing constant updates and improvements and has not reached a point of being considered a stable codebase. It works, of course...it's just not something we can call finished.
 
 # Who is responsible for SEPAL?
 
-...to do this too
+SEPAL is a project of the Forestry Department of the United Nations Food and Agriculture Organization (FAO) under a project funded by the Government of Norway. 
 
 # How do I get started with SEPAL?
 
@@ -33,7 +35,9 @@ When you first login to SEPAL, you are met with 4 choices: Search, Browse, Proce
 Click on the Search icon.
  
 You are now presented with some basic parameters to begin your search for data.  
- 
+
+Step 1 is to create a mosaic. So...click on 'Mosaic'
+
 The basics here are that you must supply a geographic area and a target date about which to search for data.  SEPAL 2.0 includes search for data by country boundary or by a user-drawn polygon.  You may specify a target date around which to search for satellite imagery.  A target date is the day of the year for which you wish to make a satellite image composite or mosaic.  For example…If you know when the best time of year is to get a largely cloud-free picture of your area of interest (AOI), we would suggest using this day as your target date.  The default target date is the current date.
  
 When target date and area of interest are selected…
@@ -110,5 +114,6 @@ To terminate an instance go the terminal and type ‘exit’ at the command prom
 This is all I can include at the moment in the way of an introduction to the SEPAL platform.  Please feel free to give it a try and e-mail me with comments or questions at erik.lindquist@fao.org.  Or…better yet…post your question or suggestion to our support community at http://www.openforis.org/support/.  Then we can all learn from each other. 
 
 # Tutorials
-
+[How to get started building data in SEPAL](https://drive.google.com/open?id=10UrOxmjCTtvPofGKnTfVCtZIXnL4ga7D)
+[How to perform a stratified area estimation in SEPAL](https://github.com/openforis/accuracy-assessment/blob/30d284322269d694ffd607b5520721c1bfe6feb5/presentations/p_sae_design.pdf)
 [How to use the SEPAL Open SAR Kit](https://www.dropbox.com/s/zceqgut26t70dk7/IntroSARtoolkit.pptx?dl=0)

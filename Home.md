@@ -116,7 +116,7 @@ This is all I can include at the moment in the way of an introduction to the SEP
 # Tutorials
 [How to get started building data in SEPAL](https://drive.google.com/open?id=10UrOxmjCTtvPofGKnTfVCtZIXnL4ga7D)
 
-[Change Detection in SEPAL...thanks to the United States Forest Service and the USAID CARPE Program](https://drive.google.com/open?id=16LpaPialedXChnAZtqW4KftLwnHfYKcW)
+[Change Detection in SEPAL...thanks to the United States Forest Service and the USAID CARPE Program](https://drive.google.com/open?id=1CciafbeNnZOw1cYg71AiJKFJo3bq1DvE)
 
 [How to perform a stratified area estimation in SEPAL](https://github.com/openforis/accuracy-assessment/blob/30d284322269d694ffd607b5520721c1bfe6feb5/presentations/p_sae_design.pdf)
 

@@ -10,6 +10,10 @@ SEPAL is currently in a BETA testing mode only. It is undergoing constant update
 
 SEPAL is a project of the Forestry Department of the United Nations Food and Agriculture Organization (FAO) funded by the Government of Norway. 
 
+# How do I sign up for access to SEPAL?
+
+Go [HERE](tinyurl.com/fao-sepal) and enter your information
+
 # How do I get started with SEPAL?
 
 Login…

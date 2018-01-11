@@ -32,63 +32,7 @@ SEPAL 2.0 works on the concept of ‘user budgets’.  These budgets refer to a 
  
 It should be noted that searching for data, compositing data and previewing the result of the searching and compositing do not count at all towards your monthly user budget!!  You can do as much searching and testing of mosaicking as you want without charging your user account for processing time.
  
-So…what to do first?  Search!!
- 
-When you first login to SEPAL, you are met with 4 choices: Search, Browse, Process and Terminal.  Since this is your first time in SEPAL, the Search capability is probably what interests you most.
- 
-Click on the Search icon.
- 
-You are now presented with some basic parameters to begin your search for data.  
-
-Step 1 is to create a mosaic. So...click on 'Mosaic'
-
-The basics here are that you must supply a geographic area and a target date about which to search for data.  SEPAL 2.0 includes search for data by country boundary or by a user-drawn polygon.  You may specify a target date around which to search for satellite imagery.  A target date is the day of the year for which you wish to make a satellite image composite or mosaic.  For example…If you know when the best time of year is to get a largely cloud-free picture of your area of interest (AOI), we would suggest using this day as your target date.  The default target date is the current date.
- 
-When target date and area of interest are selected…
- 
-Click on SEARCH…
- 
-SEPAL will zoom to your area of interest and populate the area with the LANDSAT data scene boundaries that intersect your AOI.  Each scene area will show ‘0’ indicating that you have no data selected yet for each scene.
- 
-Next we ‘AUTO-SELECT’ Landsat data to fill the scene area in order to try and make the best image composite/mosaic we can for our ‘target date’ of interest…so…
- 
-Click on AUTO-SELECT
- 
-Here you are presented with some data selection options.  
- 
-The slider bar…
- 
-Is the target date the most important parameter in your data selection?  Or is a cloud-free mosaic the most important thing to obtain?  The ‘slider bar’ weighting cloud-cover or target date as the most important parameter will help you automatically choose Landsat data based on that which is most important to you!  The default setting is 50/50…which will return the most cloud-free mosaic with pixels from images as close to the target date as possible.  You can adjust this to weight cloud-free-ness more importantly than target date or vice-versa.
- 
-Sensors…
- 
-Which Landsat sensor(s) data would you like to retrieve?  By clicking the sensor indicators off or on (DEFAULT is ON) you can control the data returned to your query.
- 
-Date Range…
- 
-Can you make the mosaic you want for your AOI from only 1 year of satellite acquisitions?  If you can, great!  If you need MORE than 1 year to do it…for very cloudy areas, for example…then you can adjust the number of years to search for data on either side of the target date in order to make the best mosaic you can.
- 
-Min-Max Number of Scenes…
- 
-You can set these parameters to control the minimum or maximum number of Landsat scenes returned from your query.  Generally speaking, the best mosaic you can make with the least amount of scenes is better than combining more scenes.  These parameters are especially useful when dealing with L7-SLC off data, for example.  L7-SLC-off data have scan gaps so are missing data even if they may not contain clouds or any other atmospheric contamination.  It might be a good idea then to set the minimum number of scenes to > 1 in order to ensure your query returns.  Likewise, to return the most cloud-free mosaic possible with, say, 3 Landsat scenes, set the slider bar to 100% cloud free and the maximum number of scenes to 3.  Leave the MAX setting blank to remove the limit on the number of possible acquisitions returned.  Mix and match the combinations as you choose!
- 
-Click on SUBMIT
- 
-You will see that your circles are now filled with numbers!! These numbers represent the acquisitions per scene pre-selected to provide a largely cloud-free mosaic with Landsat data that meet your selection criteria.  Numbers are nice, but what you really want is data!  So…
- 
-Click on PREVIEW
- 
-Your composite/mosaic is drawn on-screen…in the 3-band color combination you choose.
- 
-If you are HAPPY?
- 
-You can click on ‘Retrieve’ and your mosaic will be downloaded to your SEPAL 2.0 workspace!
- 
-If you are SAD?
- 
-You may auto-select again and change your parameters or you may click on individual scenes within your AOI and adjust the acquisitions manually.
- 
-That’s a lot of text for a simple introduction.  So…I stop there with that bit.
+For more detailed instruction, please see the Tutorials section below!
  
 What else can we do???
  

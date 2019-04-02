@@ -1,8 +1,28 @@
 SEPAL is part of the [Open Foris](http://www.openforis.org) suite of tools. SEPAL allows users to query and process satellite data quickly and efficiently, tailor their products for local needs, and produce sophisticated and relevant geospatial analyses quickly. Harnessing cloud-based supercomputers and modern geospatial data infrastructures (e.g. Google Earth Engine), SEPAL enables access and processing of historical satellite data as well as newer data from Landsat and higher-resolution data from Europe's Copernicus programme.
 
-# Thanks to
-![Government of Norway](https://www.regjeringen.no/contentassets/fa89ecd1c8994000861f304053bf4be9/nicfi_3.png)
-![Government of Japan and JAXA](http://www.isas.jaxa.jp/home/labam/image/jaxa2.png)
+
+<img src="http://www.fao.org/forestry/40312-0a3b3cb197a5127a5cb9208d676c84cec.jpg" height="100"  />&emsp;
+
+# Thanks to 
+<img src="https://www.regjeringen.no/contentassets/fa89ecd1c8994000861f304053bf4be9/nicfi_3.png" height="100"  />&emsp;
+
+# In partnership with
+<img src="https://www.esa.int/esalogo/images/downloads/Logo_Fingerprint_withsignature/Office_presentation/23_logo_dark_blue_sign_A.bmp" height="100"  />&emsp;&emsp;
+<img src="http://www.isas.jaxa.jp/home/labam/image/jaxa2.png" height="100"  />&emsp;&emsp;
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/NASA_logo.svg/1200px-NASA_logo.svg.png" height="100"  />&emsp;&emsp;
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/1920px-Google_2015_logo.svg.png" height="100"  />&emsp;&emsp;
+<img src="http://firecontinuumconference.org/wp-content/uploads/2017/05/SIG-Stacked_2015.png" height="100"  />&emsp;&emsp;
+<img src="http://ec.europa.eu/wel/template-2012/images/logo/logo_en.gif" height="100"  />&emsp;&emsp;&emsp;&emsp;
+<img src="http://www.openforis.org/fileadmin/template/pic/site/logo/partners/ForminFinland_logo.png" height="100"  />&emsp;&emsp;
+<img src="http://www.openforis.org/fileadmin/template/pic/site/logo/partners/bmulogo_en.jpg" height="100"  />&emsp;&emsp;
+<img src="https://pbs.twimg.com/media/DaGwi-UV4AA8ZBX.png" height="100"  />&emsp;&emsp;
+<img src="http://www.sweeper-robot.eu/images/logos/wur_new.png" height="60"  />&emsp;&emsp;
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTKBD3YlU8ukX_UYHbkJpeh0B7sRRiG5wvS8jSMEkyhyURJy5UHQ" height="60"  />&emsp;&emsp;
+
+
+
+
+
 
 # What is SEPAL?
 

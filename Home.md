@@ -11,18 +11,18 @@ SEPAL is part of the [Open Foris](http://www.openforis.org) suite of tools. SEPA
 <img src="https://www.esa.int/esalogo/images/downloads/Logo_Fingerprint_withsignature/Office_presentation/23_logo_dark_blue_sign_A.bmp" height="100"  />&emsp;&emsp;
 <img src="http://www.isas.jaxa.jp/home/labam/image/jaxa2.png" height="100"  />&emsp;&emsp;
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/NASA_logo.svg/1200px-NASA_logo.svg.png" height="100"  />&emsp;&emsp;
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/1920px-Google_2015_logo.svg.png" height="100"  />&emsp;&emsp;
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/1920px-Google_2015_logo.svg.png" height="70"  />&emsp;&emsp;
 <img src="https://upload.wikimedia.org/wikipedia/en/thumb/5/5b/Japan_International_Cooperation_Agency_logo.svg/1200px-Japan_International_Cooperation_Agency_logo.svg.png" height="100"  />&emsp;&emsp;
 <img src="http://ec.europa.eu/wel/template-2012/images/logo/logo_en.gif" height="100"  />&emsp;&emsp;
 <img src="http://www.openforis.org/fileadmin/template/pic/site/logo/partners/ForminFinland_logo.png" height="100"  />&emsp;&emsp;
-<img src="http://www.openforis.org/fileadmin/template/pic/site/logo/partners/bmulogo_en.jpg" height="100"  />&emsp;&emsp;
+<img src="https://panorama.solutions/sites/default/files/styles/medium_retina/public/federal_ministry_for_the_environment_nature_conservation_building_and_nuclear_safety_of_germany_bmub_0.png?itok=uI1WpUqi" height="90"  />&emsp;&emsp;
+<img src="http://www.earthobservations.org/images/articles/201801_gfoi_logo.jpg" height="100"  />&emsp;&emsp;
 <img src="https://pbs.twimg.com/media/DaGwi-UV4AA8ZBX.png" height="100"  />&emsp;&emsp;
+<img src="https://egsc.usgs.gov/silvacarbon/images/logo@2x-sc.png" height="70"  />&emsp;&emsp;
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/KfW_Bankengruppe.svg/1280px-KfW_Bankengruppe.svg.png" height="60"  />&emsp;&emsp;
 <img src="http://firecontinuumconference.org/wp-content/uploads/2017/05/SIG-Stacked_2015.png" height="100"  />&emsp;&emsp;
 <img src="http://www.sweeper-robot.eu/images/logos/wur_new.png" height="60"  />&emsp;&emsp;
 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTKBD3YlU8ukX_UYHbkJpeh0B7sRRiG5wvS8jSMEkyhyURJy5UHQ" height="40"  />&emsp;&emsp;
-
-
-
 
 
 

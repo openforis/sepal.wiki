@@ -12,6 +12,7 @@ SEPAL is part of the [Open Foris](http://www.openforis.org) suite of tools. SEPA
 <img src="http://www.isas.jaxa.jp/home/labam/image/jaxa2.png" height="100"  />&emsp;&emsp;
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/NASA_logo.svg/1200px-NASA_logo.svg.png" height="100"  />&emsp;&emsp;
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/1920px-Google_2015_logo.svg.png" height="100"  />&emsp;&emsp;
+<img src="https://upload.wikimedia.org/wikipedia/en/thumb/5/5b/Japan_International_Cooperation_Agency_logo.svg/1200px-Japan_International_Cooperation_Agency_logo.svg.png" height="100"  />&emsp;&emsp;
 <img src="http://ec.europa.eu/wel/template-2012/images/logo/logo_en.gif" height="100"  />&emsp;&emsp;
 <img src="http://www.openforis.org/fileadmin/template/pic/site/logo/partners/ForminFinland_logo.png" height="100"  />&emsp;&emsp;
 <img src="http://www.openforis.org/fileadmin/template/pic/site/logo/partners/bmulogo_en.jpg" height="100"  />&emsp;&emsp;

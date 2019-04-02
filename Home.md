@@ -1,4 +1,8 @@
-This is the beginning of the SEPAL wiki.  It's not much.  But we'll be working on it...
+SEPAL is part of the [Open Foris](http://www.openforis.org) suite of tools. SEPAL allows users to query and process satellite data quickly and efficiently, tailor their products for local needs, and produce sophisticated and relevant geospatial analyses quickly. Harnessing cloud-based supercomputers and modern geospatial data infrastructures (e.g. Google Earth Engine), SEPAL enables access and processing of historical satellite data as well as newer data from Landsat and higher-resolution data from Europe's Copernicus programme.
+
+# Thanks to
+![Government of Norway](https://www.regjeringen.no/contentassets/fa89ecd1c8994000861f304053bf4be9/nicfi_3.png)
+![Government of Japan and JAXA](http://www.isas.jaxa.jp/home/labam/image/jaxa2.png)
 
 # What is SEPAL?
 

@@ -90,7 +90,7 @@ This is all I can include at the moment in the way of an introduction to the SEP
 # Tutorials
 [How to get started building data in SEPAL](https://drive.google.com/open?id=10UrOxmjCTtvPofGKnTfVCtZIXnL4ga7D)
 
-[Some short standard operating procedures (SOP)](https://github.com/lecrabe/ws_swalim_20190429/tree/master/docs/sop)
+[Some short standard operating procedures (SOP)](https://github.com/openforis/sepal/tree/master/docs/sop)
 
 [Change Detection in SEPAL...thanks to the United States Forest Service and the USAID CARPE Program](https://drive.google.com/open?id=1pTjItfECUt1mhQCxwrHwaAVVM7GoCFiK)
 

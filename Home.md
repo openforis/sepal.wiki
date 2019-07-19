@@ -87,7 +87,7 @@ To terminate an instance go the terminal and type ‘exit’ at the command prom
  
 This is all I can include at the moment in the way of an introduction to the SEPAL platform.  Please feel free to give it a try and e-mail me with comments or questions at erik.lindquist@fao.org.  Or…better yet…post your question or suggestion to our support community at http://www.openforis.org/support/.  Then we can all learn from each other. 
 
-# Tutorials
+# Tutorials (PDF and DOC)
 [How to get started building data in SEPAL](https://drive.google.com/open?id=10UrOxmjCTtvPofGKnTfVCtZIXnL4ga7D)
 
 [Some short standard operating procedures (SOP)](https://github.com/openforis/sepal/tree/master/docs/sop)
@@ -99,11 +99,10 @@ This is all I can include at the moment in the way of an introduction to the SEP
 [How to use the SEPAL Open SAR Kit](https://www.dropbox.com/s/zceqgut26t70dk7/IntroSARtoolkit.pptx?dl=0)
 
 # Webinars and videos:
-GOFC/GOLD videos:
 
-[Introduction to SEPAL ](http://www.gofcgold.wur.nl/redd/training-materials/webinar-series/episode/7)
+[GOFC/GOLD videos: Introduction to SEPAL ](http://www.gofcgold.wur.nl/redd/training-materials/webinar-series/episode/7)
 
-[Stratified area estimation ](http://www.gofcgold.wur.nl/redd/training-materials/webinar-series/episode/6)
+[GOFC/GOLD videos: Stratified area estimation ](http://www.gofcgold.wur.nl/redd/training-materials/webinar-series/episode/6)
 
 [Presentation of SEPAL 2.1 - 2019/07/11 EN](https://youtu.be/_MXb8_WVfqI)
 

@@ -96,8 +96,16 @@ This is all I can include at the moment in the way of an introduction to the SEP
 
 [How to perform a stratified area estimation in SEPAL](https://github.com/openforis/accuracy-assessment/blob/30d284322269d694ffd607b5520721c1bfe6feb5/presentations/p_sae_design.pdf)
 
-[A GOFC/GOLD video on how to use SEPAL...](http://www.gofcgold.wur.nl/redd/training-materials/webinar-series/episode/7)
-
-[Another GOFC/GOLD video on stratified area estimation in SEPAL](http://www.gofcgold.wur.nl/redd/training-materials/webinar-series/episode/6)
-
 [How to use the SEPAL Open SAR Kit](https://www.dropbox.com/s/zceqgut26t70dk7/IntroSARtoolkit.pptx?dl=0)
+
+# Webinars and videos:
+GOFC/GOLD videos:
+
+[Introduction to SEPAL ](http://www.gofcgold.wur.nl/redd/training-materials/webinar-series/episode/7)
+
+[Stratified area estimation ](http://www.gofcgold.wur.nl/redd/training-materials/webinar-series/episode/6)
+
+[Presentation of SEPAL 2.1 - 2019/07/11 EN](https://youtu.be/_MXb8_WVfqI)
+
+[Presentation of SEPAL 2.1 - 2019/07/12 FR](https://youtu.be/4Q5ntR2fGrQ)
+

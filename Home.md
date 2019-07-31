@@ -109,10 +109,9 @@ This is all I can include at the moment in the way of an introduction to the SEP
 [Presentation of SEPAL 2.1 - 2019/07/12 FR](https://youtu.be/4Q5ntR2fGrQ)
 
 # FAQ (English)
-Q&A session
-### 1.	For those of use who have used SEPAL, a quick summary of what's new would be 
 
-In the new version of SEPAL, the interface has been overhauled to improve the user experience. Some new features in the new interface include: Sentinel 1 mosaics, Landsat and Sentinel 2 fusion, increased flexibility with image classification, inclusion of Jupyter Labs and many other features. The new version of SEPAL is also compatible with mobile devices.
+####  1. What is new in SEPAL 2.1 ?
+	In the new version of SEPAL, the interface has been overhauled to improve the user experience. Some new features in the new interface include: Sentinel 1 mosaics, Landsat and Sentinel 2 fusion, increased flexibility with image classification, inclusion of Jupyter Labs and many other features. The new version of SEPAL is also compatible with mobile devices.
 #### 2.	What does it mean to have free access to Super Computers?
 	Access to super computers means you can process huge data sets in a short amount of time that you would not be able to process on a laptop or desktop computer due to memory and processing power limitations. You can see the list of available super-computers when you open a terminal
 #### 3.	Can we do exactly the same operations on mobile (phone) as on computers?
@@ -145,4 +144,42 @@ In the new version of SEPAL, the interface has been overhauled to improve the us
 	OrfeoToolbox commands are accessible through the SEPAL terminal. There is a user interface in the Apps, Geoprocessing Tools BETA for Unsupervised change detection (IMAD) and image segmentation using the OrfeoToolbox.
 #### 17.	Is it possible to do atmospheric correction with this tool?
 	Yes, there is an option to apply atmospheric correction in the mosaic corrections options. 
+
+# FAQ (Français)
+#### 1.	ça veux dire quoi avoir accès gratuit sur les SuperOrdinateurs?
+	Cela signifie que vous avez accès à des instances du serveur en ligne qui correspondent à des superordinateurs. La liste des instances disponibles est visible quand vous ouvrez un terminal (différentes RAM et CPU parallèles)
+#### 2.	sepal.io/ceo est aussi operationnel maintenant?
+	Sepal.io/ceo est toujours opérationnel, mais ne sera pas développé plus avant
+#### 3.	Peux-t-n faire exactement les mêmes opérations sur sépal  mobile (téléphone) que sur les ordinateurs ?
+	Pour les applications GEE oui, pour le traitement toutes les applications ne sont pas disponibles en version mobile (par exemple R-Shiny)
+#### 4.	Pour ceux qui ont déjà utilisé SEPAL, il serait utile de résumer rapidement les nouveautés.
+	Nouvelle ergonomie pour une utilisation simplifiée, mosaiques radar, fusino des données pour la classification, accès à Jupyter Lab. SEPAL est aussi disponible sur support mobile.
+#### 5.	Quelle est la taille de l'espace de travail Sepal?
+	Par défaut vous avez 20GB d’espace de stockage, qui peut être augmenté en fonction des besoins. S’adresser à un administrateur SEPAL. Aussi, il faut garder en tête que SEPAL est développé pour être une plateforme de traitement, pas de stockage. Une fois vos opérations terminées et les produits exportés, nous vous encourageons à nettoyer votre espace de travail.
+#### 6.	Google Fusion Table sera fermé à partir de décembre 2019  Sépal  fera quelque chose pour palier à cela?
+	Pour pallier la disparition des Tables de Fusion, SEPAL suivra la solution adoptée par GEE (vraisemblablement des GoogleSheets) 
+#### 7.	Pour charger les données d'apprentissage, quel est/sont les formats compatibles? j'ai eu l'impression que c'était un sheet googledoc
+-> pour l’instant des Tables de Fusion, par la suite GoogleSheets
+#### 8.	Le rééchantillonnage des mosaïques radar est-il possible ?
+-> les mosaïques radar peuvent être exportées de 10m à 100m de résolution
+#### 9.	Combien de temps faut-il pour obtenir l'accès à Sepal après mon inscription?
+	Le temps pour un membre de l’équipe de vous ouvrir un compte, en général 24h
+#### 10. Où est-ce que je pose des questions sur SEPAL?
+	Sur le SEPAL Google group ou sur le forum Open Foris Community, avec le tag SEPAL
+#### 11. Est-il possible d'utiliser R? Quel est le coût d'utilisation de la plateforme?
+	Oui un serveur rstudio est disponible et vous pouvez utiliser n’importe quel code en R (également Python, Perl). La plateforme SEPAL est gratuite
+#### 12.	Est il possible d'exporter les données et les réutiliser? 
+	Oui vous pouvez soit utiliser la fonction download dans votre navigateur de l’espace de travail, soit via un client SSH comme FileZilla. Nous recommandons d’utiliser un client SHH.
+#### 13. Est ce possible de faire la correction atmosphérique avec cet outils?
+	Oui l’option est disponible pendant la création des mosaiques
+#### 14. Dans quelle mesure Landsat et Sentinel-2 sont-ils combinés pour former un composite cohérent?
+	Autant que disponible dans les catalogues GEE. Pour le moment, les résultats obtenus sont satisfaisants.
+#### 15. Lorsque je télécharge un produit, est-ce qu'il vient avec ses métadonnées?
+	Oui, les metadonnées sont disponibles sous forme de bande dans les options de téléchargement.
+#### 16. Une autre question, Rémi a mentionné l'orféo toolbox et c'est vraiment une option super intéréssante. Comment prendre en main cette option? 
+	Vous avez accès directement aux librairies OTB depuis le terminal. Si vous avez un code avec OTB, il pourra tourner depuis votre interface de choix
+17.	pendant combien de temps le résultat des traitements est conservé dans SEPAL?
+	Autant que vous les laissez sur la plateforme. Nous vous conseillons cependant de nettoyer votre espace de travail régulièrement et de supprimer les fichiers une fois les résultats téléchargés
+#### 18. Comment puis-je exporter les données et les importer dans qgis
+	Oui vous pouvez soit utiliser la fonction download dans votre navigateur de l’espace de travail, soit via un client SSH comme FileZilla. Nous recommandons d’utiliser un client SHH. Vous pouvez ensuite utiliser QGIS ou un autre SIG pour visualiser et manipuler vos résultats.
 

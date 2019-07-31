@@ -108,3 +108,40 @@ This is all I can include at the moment in the way of an introduction to the SEP
 
 [Presentation of SEPAL 2.1 - 2019/07/12 FR](https://youtu.be/4Q5ntR2fGrQ)
 
+# FAQ (English)
+Q&A session
+1.	For those of use who have used SEPAL, a quick summary of what's new would be helpful.
+	In the new version of SEPAL, the interface has been overhauled to improve the user experience. Some new features in the new interface include: Sentinel 1 mosaics, Landsat and Sentinel 2 fusion, increased flexibility with image classification, inclusion of Jupyter Labs and many other features. The new version of SEPAL is also compatible with mobile devices.
+2.	What does it mean to have free access to Super Computers?
+	Access to super computers means you can process huge data sets in a short amount of time that you would not be able to process on a laptop or desktop computer due to memory and processing power limitations. You can see the list of available super-computers when you open a terminal
+3.	Can we do exactly the same operations on mobile (phone) as on computers?
+	In the processing tab, yes. In the app tab, not yet, the interfaces for applications are not 100% adapted to use on mobile phones.
+4.	How big is the Sepal workspace?
+	Each user starts with 20 GB of storage in SEPAL. SEPAL also has a limit for monthly storage budget. Make sure you clean your data space once if you have finished processing. SEPAL is not intended to be a storage platform but a processing platform
+5.	How long does it take to get Sepal access once I signup?
+	For now the sign up process is manual, a member of the SEPAL team needs to approve each sign up request. Therefore, it can take up to a couple of days to get an account.
+6.	Where do I ask questions about SEPAL? 
+	Questions can be posted on the SEPAL Google group or the Open Foris Community Support forum with the tag SEPAL 
+7.	What are the compatible formats for training data inputs? I had the impression it was a sheet GoogleDoc?
+	Training data should be in a fusion table format. Training data can be loaded into SEPAL using the fusion table ID. Discussions with the Google Earth Engine team indicate that GoogleSheets will be used after Fusion Table get deprecated and we will use the same approach.
+8.	Is resampling of radar mosaics possible?
+	Both radar and optical mosaics can be exported at any resolution between 10 and 100 meters.
+9.	Is it possible to use R script? 
+	Yes! R can be used through Rstudio or Jupyter notebooks
+10.	What is the cost of using the platform?
+	It’s free for all our users! Each users gets a virtual budget so the SEPAL team can monitor the usage of the platform but it does not cost anything for the users. 
+11.	Is it possible to export the data and reuse it?
+	Yes, there are a few options for exporting your data from SEPAL to your computer. You can export the data using the download interface through the folder structure in SEPAL. You can also use a SSH file client such as FileZilla or through the export through the export option in RStudio. The fastest way is through a SSH file client.
+12.	For how long are your results kept in SEPAL?
+	Results are kept in SEPAL for as long as you don’t delete them, but we advise you to regularly clean your working space
+13.	How well do Landsat and Sentinel-2 combine into a consistent composite?
+	They do as good as when they are processed in GEE. Results obtained so far have proven satisfactory
+14.	When I download a product, does it come with it's metadata?
+	There is the option to download metadata layers as bands when exporting a mosaic.
+15.	What will be the replacement of FUSION TABLES?
+	Google Sheets
+16.	How is OrfeoToolbox accessible through SEPAL?
+	OrfeoToolbox commands are accessible through the SEPAL terminal. There is a user interface in the Apps, Geoprocessing Tools BETA for Unsupervised change detection (IMAD) and image segmentation using the OrfeoToolbox.
+17.	Is it possible to do atmospheric correction with this tool?
+	Yes, there is an option to apply atmospheric correction in the mosaic corrections options. 
+

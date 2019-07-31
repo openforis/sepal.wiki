@@ -110,9 +110,10 @@ This is all I can include at the moment in the way of an introduction to the SEP
 
 # FAQ (English)
 Q&A session
-1.	For those of use who have used SEPAL, a quick summary of what's new would be helpful.
-	In the new version of SEPAL, the interface has been overhauled to improve the user experience. Some new features in the new interface include: Sentinel 1 mosaics, Landsat and Sentinel 2 fusion, increased flexibility with image classification, inclusion of Jupyter Labs and many other features. The new version of SEPAL is also compatible with mobile devices.
-2.	What does it mean to have free access to Super Computers?
+## 1.	For those of use who have used SEPAL, a quick summary of what's new would be 
+
+In the new version of SEPAL, the interface has been overhauled to improve the user experience. Some new features in the new interface include: Sentinel 1 mosaics, Landsat and Sentinel 2 fusion, increased flexibility with image classification, inclusion of Jupyter Labs and many other features. The new version of SEPAL is also compatible with mobile devices.
+## 2.	What does it mean to have free access to Super Computers?
 	Access to super computers means you can process huge data sets in a short amount of time that you would not be able to process on a laptop or desktop computer due to memory and processing power limitations. You can see the list of available super-computers when you open a terminal
 3.	Can we do exactly the same operations on mobile (phone) as on computers?
 	In the processing tab, yes. In the app tab, not yet, the interfaces for applications are not 100% adapted to use on mobile phones.

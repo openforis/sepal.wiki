@@ -146,14 +146,14 @@ This is all I can include at the moment in the way of an introduction to the SEP
 	Yes, there is an option to apply atmospheric correction in the mosaic corrections options. 
 
 # FAQ (Français)
-#### 1.	ça veux dire quoi avoir accès gratuit sur les SuperOrdinateurs?
+#### 1.	Ça veux dire quoi avoir accès gratuit sur les SuperOrdinateurs?
 	Cela signifie que vous avez accès à des instances du serveur en ligne qui correspondent à des superordinateurs. La liste des instances disponibles est visible quand vous ouvrez un terminal (différentes RAM et CPU parallèles)
-#### 2.	sepal.io/ceo est aussi operationnel maintenant?
+#### 2. Est-ce que sepal.io/ceo est aussi operationnel maintenant?
 	Sepal.io/ceo est toujours opérationnel, mais ne sera pas développé plus avant
-#### 3.	Peux-t-n faire exactement les mêmes opérations sur sépal  mobile (téléphone) que sur les ordinateurs ?
+#### 3.	Peut-on faire exactement les mêmes opérations sur SEPAL  mobile (téléphone) que sur les ordinateurs ?
 	Pour les applications GEE oui, pour le traitement toutes les applications ne sont pas disponibles en version mobile (par exemple R-Shiny)
 #### 4.	Pour ceux qui ont déjà utilisé SEPAL, il serait utile de résumer rapidement les nouveautés.
-	Nouvelle ergonomie pour une utilisation simplifiée, mosaiques radar, fusino des données pour la classification, accès à Jupyter Lab. SEPAL est aussi disponible sur support mobile.
+	Nouvelle ergonomie pour une utilisation simplifiée, mosaiques radar, fusion des données pour la classification, accès à Jupyter Lab. SEPAL est aussi disponible sur support mobile.
 #### 5.	Quelle est la taille de l'espace de travail Sepal?
 	Par défaut vous avez 20GB d’espace de stockage, qui peut être augmenté en fonction des besoins. S’adresser à un administrateur SEPAL. Aussi, il faut garder en tête que SEPAL est développé pour être une plateforme de traitement, pas de stockage. Une fois vos opérations terminées et les produits exportés, nous vous encourageons à nettoyer votre espace de travail.
 #### 6.	Google Fusion Table sera fermé à partir de décembre 2019  Sépal  fera quelque chose pour palier à cela?
@@ -168,7 +168,7 @@ This is all I can include at the moment in the way of an introduction to the SEP
 	Sur le SEPAL Google group ou sur le forum Open Foris Community, avec le tag SEPAL
 #### 11. Est-il possible d'utiliser R? Quel est le coût d'utilisation de la plateforme?
 	Oui un serveur rstudio est disponible et vous pouvez utiliser n’importe quel code en R (également Python, Perl). La plateforme SEPAL est gratuite
-#### 12.	Est il possible d'exporter les données et les réutiliser? 
+#### 12. Est il possible d'exporter les données et les réutiliser? 
 	Oui vous pouvez soit utiliser la fonction download dans votre navigateur de l’espace de travail, soit via un client SSH comme FileZilla. Nous recommandons d’utiliser un client SHH.
 #### 13. Est ce possible de faire la correction atmosphérique avec cet outils?
 	Oui l’option est disponible pendant la création des mosaiques
@@ -176,9 +176,9 @@ This is all I can include at the moment in the way of an introduction to the SEP
 	Autant que disponible dans les catalogues GEE. Pour le moment, les résultats obtenus sont satisfaisants.
 #### 15. Lorsque je télécharge un produit, est-ce qu'il vient avec ses métadonnées?
 	Oui, les metadonnées sont disponibles sous forme de bande dans les options de téléchargement.
-#### 16. Une autre question, Rémi a mentionné l'orféo toolbox et c'est vraiment une option super intéréssante. Comment prendre en main cette option? 
+#### 16. ORFEO toolbox est vraiment une option super intéressante. Comment prendre en main cette option? 
 	Vous avez accès directement aux librairies OTB depuis le terminal. Si vous avez un code avec OTB, il pourra tourner depuis votre interface de choix
-17.	pendant combien de temps le résultat des traitements est conservé dans SEPAL?
+17.	Pendant combien de temps le résultat des traitements est conservé dans SEPAL?
 	Autant que vous les laissez sur la plateforme. Nous vous conseillons cependant de nettoyer votre espace de travail régulièrement et de supprimer les fichiers une fois les résultats téléchargés
 #### 18. Comment puis-je exporter les données et les importer dans qgis
 	Oui vous pouvez soit utiliser la fonction download dans votre navigateur de l’espace de travail, soit via un client SSH comme FileZilla. Nous recommandons d’utiliser un client SHH. Vous pouvez ensuite utiliser QGIS ou un autre SIG pour visualiser et manipuler vos résultats.

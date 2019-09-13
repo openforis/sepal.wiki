@@ -104,9 +104,11 @@ This is all I can include at the moment in the way of an introduction to the SEP
 
 [GOFC/GOLD videos: Stratified area estimation ](http://www.gofcgold.wur.nl/redd/training-materials/webinar-series/episode/6)
 
-[Presentation of SEPAL 2.1 - 2019/07/11 EN](https://youtu.be/_MXb8_WVfqI)
+[Webinar Intro SEPAL 2.1 - 2019/07/11 EN ](https://youtu.be/_MXb8_WVfqI)
 
-[Presentation of SEPAL 2.1 - 2019/07/12 FR](https://youtu.be/4Q5ntR2fGrQ)
+[Webinaire Intro SEPAL 2.1 - 2019/07/12 FR](https://youtu.be/4Q5ntR2fGrQ)
+
+[Overview ESA phi-week 2019. 2019/09/13 EN](https://livestream.com/ESA/PhiWeek2019/videos/196206053)
 
 # FAQ (English)
 

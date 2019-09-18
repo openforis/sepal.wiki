@@ -20,7 +20,7 @@ SEPAL is part of the [Open Foris](http://www.openforis.org) suite of tools. SEPA
 <img src="https://pbs.twimg.com/media/DaGwi-UV4AA8ZBX.png" height="100"  />&emsp;&emsp;
 <img src="https://egsc.usgs.gov/silvacarbon/images/logo@2x-sc.png" height="70"  />&emsp;&emsp;
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/KfW_Bankengruppe.svg/1280px-KfW_Bankengruppe.svg.png" height="60"  />&emsp;&emsp;
-<img src="https://www.dropbox.com/s/bocubrjw763zuju/SIG-Stacked.png?raw=1" height="120"  />&emsp;&emsp;
+<img src="https://www.dropbox.com/s/bocubrjw763zuju/SIG-Stacked.png?raw=1" height="100"  />&emsp;&emsp;
 <img src="http://www.sweeper-robot.eu/images/logos/wur_new.png" height="60"  />&emsp;&emsp;
 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTKBD3YlU8ukX_UYHbkJpeh0B7sRRiG5wvS8jSMEkyhyURJy5UHQ" height="40"  />&emsp;&emsp;
 

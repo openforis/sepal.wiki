@@ -38,7 +38,7 @@ SEPAL is a project of the Forestry Department of the United Nations Food and Agr
 
 # How do I sign up for access to SEPAL?
 
-Go [HERE](tinyurl.com/fao-sepal) and enter your information
+Go [HERE](https://docs.google.com/forms/d/e/1FAIpQLSci4hopXNtMOQKJzsUybaJETrAPQp8j6TCqycSBQ0XO37jBwA/viewform?c=0&w=1) and enter your information
 
 # How do I get started with SEPAL?
 

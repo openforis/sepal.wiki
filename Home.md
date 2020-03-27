@@ -110,6 +110,10 @@ This is all I can include at the moment in the way of an introduction to the SEP
 
 [Overview ESA phi-week 2019. 2019/09/13 EN](https://livestream.com/ESA/PhiWeek2019/videos/196206053)
 
+[Peatland mapping and monitoring webinar, 2020/03/18 EN](http://fao.adobeconnect.com/p93sggg5e3cw/)
+
+[ESKEN webinar, Forest mask and Fragmentation, 2020/03/26 EN](https://register.gotowebinar.com/recording/recordingView?webinarKey=9009609789979612428&registrantEmail=remi.dannunzio%40fao.org&recurrenceKey=8106934932831327500)
+
 # FAQ (English)
 
 ####  1. What is new in SEPAL 2.1 ?

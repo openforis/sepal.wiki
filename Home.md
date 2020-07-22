@@ -4,26 +4,24 @@ SEPAL is part of the [Open Foris](http://www.openforis.org) suite of tools. SEPA
 <img src="http://www.fao.org/forestry/40312-0a3b3cb197a5127a5cb9208d676c84cec.jpg" height="100"  />&emsp;
 
 # Thanks to 
-<img src="https://tethys.pnnl.gov/sites/default/files/styles/large/public/taxonomy-images/MCE-logo.jpg" height="100"  />&emsp;
-<img src="https://www.regjeringen.no/contentassets/fa89ecd1c8994000861f304053bf4be9/nicfi_3.png" height="100"  />&emsp;
+<img src="https://sepal.io/static/media/nicfi.6871872d.png" height="100"  />&emsp;
 
 # In partnership with
-<img src="https://www.esa.int/esalogo/images/downloads/Logo_Fingerprint_withsignature/Office_presentation/23_logo_dark_blue_sign_A.bmp" height="100"  />&emsp;&emsp;
-<img src="http://www.isas.jaxa.jp/home/labam/image/jaxa2.png" height="100"  />&emsp;&emsp;
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/NASA_logo.svg/1200px-NASA_logo.svg.png" height="100"  />&emsp;&emsp;
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/1920px-Google_2015_logo.svg.png" height="70"  />&emsp;&emsp;
-<img src="https://upload.wikimedia.org/wikipedia/en/thumb/5/5b/Japan_International_Cooperation_Agency_logo.svg/1200px-Japan_International_Cooperation_Agency_logo.svg.png" height="100"  />&emsp;&emsp;
-<img src="http://ec.europa.eu/wel/template-2012/images/logo/logo_en.gif" height="100"  />&emsp;&emsp;
-<img src="http://www.openforis.org/fileadmin/template/pic/site/logo/partners/ForminFinland_logo.png" height="100"  />&emsp;&emsp;
-<img src="https://panorama.solutions/sites/default/files/styles/medium_retina/public/federal_ministry_for_the_environment_nature_conservation_building_and_nuclear_safety_of_germany_bmub_0.png?itok=uI1WpUqi" height="90"  />&emsp;&emsp;
-<img src="http://www.earthobservations.org/images/articles/201801_gfoi_logo.jpg" height="100"  />&emsp;&emsp;
-<img src="https://pbs.twimg.com/media/DaGwi-UV4AA8ZBX.png" height="100"  />&emsp;&emsp;
-<img src="https://egsc.usgs.gov/silvacarbon/images/logo@2x-sc.png" height="70"  />&emsp;&emsp;
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/KfW_Bankengruppe.svg/1280px-KfW_Bankengruppe.svg.png" height="60"  />&emsp;&emsp;
-<img src="https://www.dropbox.com/s/bocubrjw763zuju/SIG-Stacked.png?raw=1" height="100"  />&emsp;&emsp;
-<img src="http://www.sweeper-robot.eu/images/logos/wur_new.png" height="60"  />&emsp;&emsp;
-<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTKBD3YlU8ukX_UYHbkJpeh0B7sRRiG5wvS8jSMEkyhyURJy5UHQ" height="40"  />&emsp;&emsp;
-
+<img src="https://sepal.io/static/media/ec.606faf72.png"      height="80"  />&emsp;&emsp;
+<img src="https://sepal.io/static/media/esa.249dd835.png"     height="80"  />&emsp;&emsp;
+<img src="https://ethz.ch/services/en/service/communication/corporate-design/logo/_jcr_content/par/fullwidthimage/image.imageformat.fullwidth.973245899.png"     height="80"  />&emsp;&emsp;
+<img src="https://sepal.io/static/media/formin.b1c639a6.png"  height="80"  />&emsp;&emsp;
+<img src="https://sepal.io/static/media/germany.4c9b1a17.png" height="80"  />&emsp;&emsp;
+<img src="https://sepal.io/static/media/gfoi.f19cdb9b.png"    height="70"  />&emsp;&emsp;
+<img src="https://sepal.io/static/media/google.ba6a2220.png"  height="60"  />&emsp;&emsp;
+<img src="https://sepal.io/static/media/jaxa.c58230cc.png"    height="80"  />&emsp;&emsp;
+<img src="https://sepal.io/static/media/jica.7169caf9.png"    height="80"  />&emsp;&emsp;
+<img src="https://sepal.io/static/media/nasa.3fe966d1.png"    height="80"  />&emsp;&emsp;
+<img src="https://sepal.io/static/media/kfw.3826a49d.png"     height="50"  />&emsp;&emsp;
+<img src="https://sepal.io/static/media/sc.35909177.png"      height="60"  />&emsp;&emsp;
+<img src="https://sepal.io/static/media/servir.8a10c5c4.png"  height="80"  />&emsp;&emsp;
+<img src="https://sepal.io/static/media/sig.6ac46bfb.png"     height="80"  />&emsp;&emsp;
+<img src="https://sepal.io/static/media/wageningen.d43eac2c.png" height="50"  />&emsp;&emsp;
 
 
 # What is SEPAL?

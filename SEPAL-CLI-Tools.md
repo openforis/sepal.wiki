@@ -1,30 +1,30 @@
 SEPAL platform includes a variety of useful Command Line Interface utilities to help resolve particular problems, some of them are listed below:
 
-# Geospatial Data Abstraction Library (GDAL) 
+## Geospatial Data Abstraction Library (GDAL) 
 
 GDAL is a translator library for raster and vector geospatial data formats. 
 
 **See more**: https://gdal.org/programs/index.html
 
-# Orfeo ToolBox (OTB)
+## Orfeo ToolBox (OTB)
 
 OTB is an open-source project for state-of-the-art remote sensing. It can process high resolution optical, multispectral, and radar images at the terabyte scale.
 
 **See more**: https://www.orfeo-toolbox.org/CookBook/CliInterface.html
 
-# Google Earth Engine (GEE)
+## Google Earth Engine (GEE)
 
 GEE is a cloud-based platform for planetary-scale environmental data analysis. The earthengine CLI tool is a utility program that allows managing Earth Engine assets and tasks.
 
 **See more**: https://developers.google.com/earth-engine/command_line
 
-# Google Drive
+## Google Drive
 
 The `drive` CLI is a utility that allows managing the Google Drive account from the SEPAL console.
 
-## Usage
+### Usage
 
-### Upload SEPAL files.
+#### Upload SEPAL files.
 
 Start an authorization token:
 ```bash
@@ -40,7 +40,6 @@ $ # Confirm the changes and wait for the transfer.
 ### Additional commands
 
 ```bash
-$ drive init          # Starts authorization token
 $ about               # print out information about your Google drive
 $ clashes             # fix clashes by renaming or trashing files
 $ copy                # copy remote paths to a destination

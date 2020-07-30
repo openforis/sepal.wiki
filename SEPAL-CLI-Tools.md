@@ -20,7 +20,7 @@ GEE is a cloud-based platform for planetary-scale environmental data analysis. T
 
 # Google Drive
 
-The `drive ` CLI is a utility that allows managing the Google Drive account from the SEPAL console.
+The `drive` CLI is a utility that allows managing the Google Drive account from the SEPAL console.
 
 ## Usage
 

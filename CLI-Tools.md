@@ -12,6 +12,12 @@ OTB is an open-source project for state-of-the-art remote sensing. It can proces
 
 **See more**: https://www.orfeo-toolbox.org/CookBook/CliInterface.html
 
+## Open Foris Geospatial Toolkit (OFGT)
+
+OFGT is a collection of command-line utilities for the processing of geographical data. It is particularly useful for processing big amounts of raster data and provides a wide range of functionalities including image manipulation, statistics, segmentation, and classification.
+
+**See more**: http://www.openforis.org/fileadmin/user_upload/Geospatial_Toolkit/OFGT_usermanual.pdf
+
 ## Google Earth Engine (GEE)
 
 GEE is a cloud-based platform for planetary-scale environmental data analysis. The earthengine CLI tool is a utility program that allows managing Earth Engine assets and tasks.
@@ -93,7 +99,6 @@ $ version             # 0.3.9
 AWS provides on-demand cloud computing platforms, its CLI allows to manage the AWS services on SEPAL:
 
 **See more**: https://docs.aws.amazon.com/cli/latest/reference/
-
 
 
 

@@ -98,6 +98,13 @@ $ version             # 0.3.9
 
 AWS provides on-demand cloud computing platforms, its CLI allows to manage the AWS services on SEPAL:
 
+
+* Copy files from source to destination between SEPAL accounts.
+
+```bash
+scp -P 443 –r sepal_user_name@ssh.sepal.io:/home/source/remote/folder/* /home/user/local/folder/
+```
+
 **See more**: https://docs.aws.amazon.com/cli/latest/reference/
 
 

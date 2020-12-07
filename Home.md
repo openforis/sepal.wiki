@@ -1,7 +1,7 @@
 SEPAL is part of the [Open Foris](http://www.openforis.org) suite of tools. SEPAL allows users to query and process satellite data quickly and efficiently, tailor their products for local needs, and produce sophisticated and relevant geospatial analyses quickly. Harnessing cloud-based supercomputers and modern geospatial data infrastructures (e.g. Google Earth Engine), SEPAL enables access and processing of historical satellite data as well as newer data from Landsat and higher-resolution data from Europe's Copernicus programme.
 
 
-<img src="http://www.fao.org/forestry/40312-0a3b3cb197a5127a5cb9208d676c84cec.jpg" height="100"  />&emsp;
+<img src="http://www.openforis.org/fileadmin/docs/openforis/pic/png/of_logo_vertical_transparent.png" height="150"  />&emsp;
 
 # Thanks to 
 <img src="https://sepal.io/static/media/nicfi.6871872d.png" height="100"  />&emsp;

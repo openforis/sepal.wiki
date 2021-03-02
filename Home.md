@@ -22,6 +22,7 @@ SEPAL is part of the [Open Foris](http://www.openforis.org) suite of tools. SEPA
 <img src="https://sepal.io/static/media/servir.8a10c5c4.png"  height="80"  />&emsp;&emsp;
 <img src="https://sepal.io/static/media/sig.6ac46bfb.png"     height="80"  />&emsp;&emsp;
 <img src="https://sepal.io/static/media/wageningen.d43eac2c.png" height="50"  />&emsp;&emsp;
+<img src="https://github.com/openforis/sepal/blob/master/docs/logos/wb.png" height="50"  />&emsp;&emsp;
 
 
 # What is SEPAL?

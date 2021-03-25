@@ -33,7 +33,7 @@ SEPAL is currently in a BETA testing mode only. It is undergoing constant update
 
 # Who is responsible for SEPAL?
 
-SEPAL is a project of the Forestry Department of the United Nations Food and Agriculture Organization (FAO) funded by the Government of Norway. 
+SEPAL is a project of the Forestry Division of the United Nations Food and Agriculture Organization (FAO) and funded by the Government of Norway. 
 
 # How do I sign up for access to SEPAL?
 
